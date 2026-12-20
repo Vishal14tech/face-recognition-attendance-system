@@ -1,0 +1,7 @@
+person_id,name,department,class_name,consent_given
+STU001,Aarav Sharma,Computer Science,CSE-A,true
+STU002,Meera Patel,Computer Science,CSE-A,true
+STU003,Rohan Verma,Data Science,DS-B,true
+STU004,Sana Khan,Data Science,DS-B,true
+STU005,Kabir Singh,Electronics,ECE-A,true
+STU006,Isha Nair,Electronics,ECE-A,true

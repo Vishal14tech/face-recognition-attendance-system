@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local biometric enrolment data: never commit real face images
+data/enrolled/
+data/demo_patterns/
+
+# Trained recognizer and label mapping: local biometric data
+models/
+*.yml
+labels.json
+
+# Local attendance databases and exports
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+exports/
+*.xlsx
+attendance_report.csv
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
